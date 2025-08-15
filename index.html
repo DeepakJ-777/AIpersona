@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Persona Chat!</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="flex flex-col items-center p-6 text-white">
+
+<h1 class="text-3xl font-bold mb-4"> Your AI Persona!╰(*°▽°*)╯ </h1>
+
+<div class="flex mb-4 w-full max-w-2xl">
+    <input id="persona" class="flex-1 p-2 rounded-l bg-slate-800 border border-slate-700" 
+           placeholder="Enter AI persona (Freedom fighter)">
+    <button id="setPersona" class="px-4 bg-indigo-600 rounded-r">Set</button>
+</div>
+
+<div id="chatbox" class="w-full max-w-2xl bg-slate-900 p-4 rounded-lg shadow-lg"></div>
+
+<div class="flex w-full max-w-2xl mt-4">
+    <input id="userInput" class="flex-1 p-2 rounded-l bg-slate-800 border border-slate-700" 
+           placeholder="Type your message...">
+    <button id="sendBtn" class="px-4 bg-green-600 rounded-r">Send</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
